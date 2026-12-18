@@ -1,0 +1,5 @@
+faster-whisper
+av==18.1.0
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+
