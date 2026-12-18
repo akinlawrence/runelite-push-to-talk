@@ -167,8 +167,3 @@ Server tuning in `whisper_server.py`:
 - Plugins loaded in the developer client are not reviewed by anyone. **Use at your own risk**, preferably on an alt account first. This project cannot promise your account is safe.
 - Not exactly sure if its rule breaking :(
 
-
-## Credits
-
-- [RuneLite](https://github.com/runelite/runelite) and its [example plugin template](https://github.com/runelite/example-plugin)
-- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) and OpenAI's [Whisper](https://github.com/openai/whisper)
